@@ -1,0 +1,55 @@
+window.SITE_DEFAULT = {
+  brand: { main: "Piol", accent: "Portfolio" },
+  name: "Jhon Benedict Piol",
+  tagline: "Aspiring Web Developer | Exploring technology, creating possibilities, and growing one project at a time | BSIT 3rd - Year Student",
+  photo: "images/profile.jpg",
+  home: { eyebrow: "Welcome" },
+  about: {
+    eyebrow: "About me",
+    title: "A little information about who I am",
+    cards: [
+      { title: "Personal background", text: "A 3rd - year BSIT student in Far Eastern University, from Silang, Cavite and being from a family full of IT professionals, it motivates me to do better as a student and as an aspiring IT professional. I am very approachable and will gladly accept any role that is given to me." },
+      { title: "Educational background", text: "3rd - Year BS Information Technology - Far Eastern University" },
+      { title: "Interests & career aspirations", text: "Passionate about Web developing, and as a BSIT student, I aspire to become a skilled web developer, creating responsive, user-friendly, and visually appealing websites." },
+      { title: "Personal & professional goals", text: "Continue improving my technical and personal skills, gain confidence in my abilities, and build a strong foundation. Become a successful and well-rounded web developer." }
+    ]
+  },
+  skills: {
+    eyebrow: "Skills",
+    title: "What I bring to the table",
+    t1: "Technical skills", t2: "Software knowledge", t3: "Soft skills",
+    technical: [
+      { name: "HTML & CSS", label: "Beginner", level: 45 },
+      { name: "JavaScript", label: "Beginner", level: 45 },
+      { name: "Python", label: "Beginner", level: 45 }
+    ],
+    software: ["VS Code", "Figma", "Canva", "MS Office", "GitHub"],
+    soft: ["Communication", "Adaptability", "Critical thinking", "Patience and perseverance", "Time management", "Attention to detail"]
+  },
+  projects: {
+    eyebrow: "Projects & achievements",
+    title: "Selected work",
+    achTitle: "Achievements & certificates",
+    list: [
+      { title: "Hoopstart", desc: "An informational website about playing basketball and the skills to learn to be able to play basketball. I am the sole creator of this website", tags: ["HTML", "CSS"], url: "https://benedict-23.github.io/Hoopstart/index.html", image: "./images/Hoopstart.png" },
+      { title: "The Elizers Academy", desc: "A chess learning website in which users can play with each other. I helped in front-end and back-end also documentation", tags: ["HTML", "CSS"], url: "https://benedict-23.github.io/Chess/", image: "./images/Chess.png" },
+      { title: "Registration", desc: "A mobile interface concept for student registratiOn. I am the sole creator of this website", tags: ["Python", "ExpoGo"], url: "https://benedict-23.github.io/RegistrationApp/", image: "./images/Registration.png" }
+    ],
+    achievements: [
+      { title: "Achievement", text: "Dean's lister - 2nd - Year" },
+      { title: "Certificate", text: "NC3 - Mockup Graphic Design" },
+      { title: "Accomplishment", text: "Created a functionable and responsive working website with my group" }
+    ]
+  },
+  contact: {
+    eyebrow: "Contact",
+    title: "Let's connect",
+    lead: "Open to opportunities, collaborations and questions. Send me a message and I'll reply as soon as I can.",
+    email: "pioljhonbenedict@gmail.com",
+    links: [
+      { label: "Fiverr", url: "https://www.fiverr.com/" },
+      { label: "GitHub", url: "https://github.com/" },
+      { label: "Teams", url: "https://teams.cloud.microsoft/" }
+    ]
+  },
+};
